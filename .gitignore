@@ -1,0 +1,12 @@
+# Data dan naskah privat: jangan pernah masuk repo publik
+private/
+*.zip
+*.mp4
+*.mov
+*.mkv
+*.webm
+ig_shots/
+.playwright-mcp/
+.env
+Thumbs.db
+.DS_Store
