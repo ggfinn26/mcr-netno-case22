@@ -8,3 +8,4 @@ Format: `tanggal | siapa | apa | langkah berikut`. Maksimal dua kalimat per bari
 2026-11-29 | catatan | `ravel_posts.csv` masih punya baris duplikat (gulir berulang); `ig_komentar_*` ±70% dari komentar tertulis | Dedup dan periksa saat verifikasi.
 2026-11-29 | pemilik+Claude | Seluruh isi CASE22 dimasukkan ke `arsip_CASE22/`; korpus tersamarkan di `data_bersih/`; registri sumber dibuat: dari 33 pustaka proposal v3 hanya 3 yang berkasnya ada dan terbaca | Cari dan kirim PDF untuk pustaka yang akan dipakai; jangan menyitir yang TIDAK_ADA.
 2026-11-29 | pemilik+Claude | Repo kedua `sdmk-volunteer-miwf` dibuat untuk tugas SDMK volunteer MIWF (BRIEF masih kosong) | Istri memotret instruksi tugas.
+2026-11-29 | pemilik+Claude | Ditambahkan: tanya identitas di awal sesi (Sabilla/Ahnaf), skill cari-unduh-sumber (cari, verifikasi DOI, unduh legal; bila diblokir minta Sabilla mengunduh) | Sabilla mulai dari PANDUAN_ISTRI.md.

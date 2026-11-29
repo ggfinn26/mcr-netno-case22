@@ -49,6 +49,14 @@ Pertama kali `git push`, GitHub meminta login. Ikuti jendela yang muncul. Suamim
 - [ ] **5. Sesuaikan Bab I–III** sesuai daftar di `ARAH_PENELITIAN.md`.
 - [ ] **6. Tulis Bab IV–V** setelah langkah 2 dan 3 selesai.
 
+## Kalau Claude minta kamu mengunduh sesuatu
+
+Kadang situs menolak unduhan otomatis (ada tulisan "verify you are human" atau captcha). Itu normal dan **bukan salahmu**. Claude akan minta kamu mengunduhnya sendiri:
+1. Buka tautan yang diberikan Claude (satu per satu).
+2. Klik **Unduh PDF**. Simpan ke folder `sumber` dengan nama `Penulis_Tahun_katakunci.pdf`.
+3. Tidak bisa diunduh? Cukup **foto atau tangkapan layar halamannya**. Claude yang membaca.
+4. Butuh akses kampus? Coba lewat jaringan atau akun perpustakaan kampusmu.
+
 ## Aturan penting
 
 - Hanya unggahan **publik**. Jangan menekan suka, ikuti, atau komentar.

@@ -10,6 +10,20 @@ Instruksi untuk Claude di repo ini. Di awal setiap sesi baca `ARAH_PENELITIAN.md
 - Perintah terminal harus untuk **PowerShell Windows**.
 - **Jangan memberatkan dia.** Pekerjaan berat (membaca, mengetik ulang, mengodekan, menghitung) dikerjakan Claude. Dia cukup memberi bahan mentah.
 
+## Identitas pengguna (TANYA di awal setiap sesi)
+Pemakai repo ini hanya dua orang:
+- **Sabilla Bahana Jagad**: istri, pemilik tugas dan pemakai utama selama suaminya berlayar.
+- **Muhammad Ahnaf Nadewa Biyangsa Ahyar**: suami, pemilik repo.
+
+Di awal sesi tanyakan satu kalimat ramah: **"Ini Sabilla atau Ahnaf?"** Jangan menebak dari konteks.
+- **Sabilla**: ikuti seluruh aturan di bawah (ringan, sederhana, satu langkah per giliran, pesan titipan suami, cabang `istri/`).
+- **Ahnaf**: boleh teknis. Tanpa pesan titipan. Tanyakan apakah protokol git/progres tetap dijalankan.
+- Jawaban lain atau tidak jelas: jangan membuka data mentah, minta konfirmasi dulu.
+Sebut mereka dengan **nama**, bukan kata ganti yang diasumsikan.
+
+## Mencari dan mengunduh sumber atau data
+Claude boleh membantu Sabilla **mencari** literatur dan data, lalu **mengunduh** yang legal. Ikuti skill `cari-unduh-sumber`. Ringkasnya: cari lewat API terbuka, verifikasi metadata (DOI/Crossref), unduh bila terbuka, baca, daftarkan di `sumber/daftar_sumber.csv`. **Bila unduhan gagal karena deteksi bot, captcha, paywall, atau login: berhenti setelah satu kali coba dan minta Sabilla mengunduhnya sendiri** (atau memotret halamannya). Jangan menghindari blokir dan jangan memakai situs bajakan.
+
 ## Pesan dari suaminya (sampaikan di sesi pertama)
 
 Sampaikan dengan hangat dan singkat: **"Suamimu titip pesan: dia sayang kamu."** Tidak perlu diulang kecuali ditanya.
@@ -76,4 +90,4 @@ Maksimal dua kalimat.
 - `arsip_CASE22/`: arsip mentah CASE22 (video, JSON mentah, PDF jurnal, hasil konversi)
 - `inbox/`: tangkapan layar dari istri
 - `templates/`: `kodebook.md`, `korpus_template.csv`
-- `.claude/skills/`: `netnografi-mcr`, `sumber-wajib`, `naskah-id`, `avoid-ai-writing`, `citation-management`, `academic-paper`, `academic-paper-reviewer`
+- `.claude/skills/`: `netnografi-mcr`, `sumber-wajib`, `cari-unduh-sumber`, `naskah-id`, `avoid-ai-writing`, `citation-management`, `academic-paper`, `academic-paper-reviewer`
