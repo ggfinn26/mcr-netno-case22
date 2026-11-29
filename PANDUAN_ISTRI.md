@@ -45,7 +45,7 @@ Pertama kali `git push`, GitHub meminta login. Ikuti jendela yang muncul. Suamim
 - [ ] **1. Kenalan dengan data (30 menit).** Minta Claude: _"Ringkas isi folder data_bersih/korpus dengan bahasa sederhana."_
 - [ ] **2. Lengkapi sisi resmi.** Claude akan minta beberapa tangkapan layar (unggahan resmi @ravelentertainment dan @mychemicalromance soal konser Jakarta, plus komentar teratasnya). **Maksimal 5 gambar sekali.** Taruh di folder `inbox/`, lalu bilang ke Claude "sudah".
 - [ ] **3. Verifikasi kode (± 1 jam).** Minta: _"Tunjukkan 20 komentar dari ig_komentar_kode_awal.csv, saya cek kodenya satu per satu."_ Betulkan bila salah.
-- [ ] **4. Sumber untuk konsep baru.** Dari 33 pustaka di proposal, **hanya 3 yang berkasnya ada**. Claude akan memberi daftar yang perlu dicari. Kamu cukup mengirim PDF-nya (atau foto halaman) ke folder `sumber/`.
+- [ ] **4. Sumber untuk konsep baru.** Dari 33 pustaka di proposal, **hanya 8 yang berkasnya ada**. Sisanya ada di **`sumber/UNDUH_SABILLA.md`** (artikel dulu, 9 buah). Kamu cukup mengunduh PDF-nya (atau memfoto halaman) ke folder `sumber/`.
 - [ ] **5. Sesuaikan Bab I–III** sesuai daftar di `ARAH_PENELITIAN.md`.
 - [ ] **6. Tulis Bab IV–V** setelah langkah 2 dan 3 selesai.
 
