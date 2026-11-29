@@ -1,0 +1,19 @@
+W1027 18:43:15.671000 609 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+2026-10-27 18:43:17,694	INFO	docling.document_converter: Going to convert document batch...
+2026-10-27 18:43:17,696	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash ad5a939f8d6b6a9c3bfb6a1b97ee8107
+2026-10-27 18:43:19,024	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-10-27 18:43:19,555	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /Users/rismaniswaty/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights:  75%|███████▍  | 574/770 [00:00<00:00, 5713.77it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5997.21it/s]
+2026-10-27 18:43:20,664	INFO	docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-10-27 18:43:20,950	INFO	docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /Users/rismaniswaty/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-10-27 18:43:22,158	INFO	docling.pipeline.base_pipeline: Processing document carat_tiktok_netnography_2026.pdf
+2026-10-27 18:43:56,911	INFO	docling.document_converter: Finished converting document carat_tiktok_netnography_2026.pdf in 39.80 sec.
+2026-10-27 18:43:57,689	INFO	docling.document_converter: Going to convert document batch...
+2026-10-27 18:43:57,693	INFO	docling.pipeline.base_pipeline: Processing document evoke_nostalgia_method_2026.pdf
+2026-10-27 18:45:05,619	INFO	docling.document_converter: Finished converting document evoke_nostalgia_method_2026.pdf in 68.71 sec.
+2026-10-27 18:45:06,349	INFO	docling.document_converter: Going to convert document batch...
+2026-10-27 18:45:06,351	INFO	docling.pipeline.base_pipeline: Processing document nkotb_nostalgia_fan_loyalty_2026.pdf
+2026-10-27 18:45:53,201	INFO	docling.document_converter: Finished converting document nkotb_nostalgia_fan_loyalty_2026.pdf in 47.57 sec.
+2026-10-27 18:45:58,685	INFO	docling.document_converter: Going to convert document batch...
+2026-10-27 18:45:58,936	INFO	docling.pipeline.base_pipeline: Processing document swiftie_digital_ethnography_2026.pdf
+2026-10-27 18:46:28,024	INFO	docling.document_converter: Finished converting document swiftie_digital_ethnography_2026.pdf in 34.84 sec.

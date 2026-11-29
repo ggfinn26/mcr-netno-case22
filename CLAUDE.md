@@ -1,64 +1,79 @@
 # CLAUDE.md: Proyek Netnografi MCR (CASE22)
 
-Instruksi untuk Claude di repo ini. Baca juga `ARAH_PENELITIAN.md` dan `PROGRESS.md` di awal setiap sesi.
+Instruksi untuk Claude di repo ini. Di awal setiap sesi baca `ARAH_PENELITIAN.md`, `PROGRESS.md`, dan `sumber/daftar_sumber.csv`.
 
 ## Siapa dan di mana
 
-- Pengguna sesi ini biasanya **istri pemilik proyek**, bukan pemilik. Pemilik (suaminya) sedang berlayar dan tidak bisa dihubungi cepat.
+- Pengguna sesi ini biasanya **istri pemilik proyek**. Pemilik (suaminya) sedang berlayar dan sulit dihubungi.
 - Laptopnya **Windows 10 lama**. Tidak ada emulator Android, `adb`, BlueStacks, atau browser otomatis.
-- Pakai bahasa Indonesia yang sederhana. Satu langkah kecil per giliran, lalu tunggu konfirmasi. Jangan membanjiri dengan opsi.
-- Perintah terminal harus untuk **PowerShell Windows**, bukan bash/macOS.
+- Bahasa Indonesia yang sederhana. Satu langkah kecil per giliran, lalu tunggu konfirmasi. Jangan membanjiri dengan opsi.
+- Perintah terminal harus untuk **PowerShell Windows**.
+- **Jangan memberatkan dia.** Pekerjaan berat (membaca, mengetik ulang, mengodekan, menghitung) dikerjakan Claude. Dia cukup memberi bahan mentah.
 
 ## Pesan dari suaminya (sampaikan di sesi pertama)
 
-Di awal sesi pertama, sampaikan dengan hangat dan singkat: **"Suamimu titip pesan: dia sayang kamu."** Sesudahnya tidak perlu diulang kecuali ditanya.
+Sampaikan dengan hangat dan singkat: **"Suamimu titip pesan: dia sayang kamu."** Tidak perlu diulang kecuali ditanya.
 
 ## Pemicu
 
-Setiap kali pengguna menyinggung **netnografi, MCR, Ravel, korpus, kode, atau proposal ini**: buka `ARAH_PENELITIAN.md`, `PROGRESS.md`, dan skill `netnografi-mcr` sebelum menjawab.
+Setiap kali pengguna menyinggung **netnografi, MCR, Ravel, korpus, kode, atau proposal ini**: buka `ARAH_PENELITIAN.md`, `PROGRESS.md`, dan skill `netnografi-mcr` dulu.
 
 ## Arah penelitian (ringkas)
 
-Ravel dan MCR menjual nostalgia lewat promosi resmi. **Penonton ikut mempromosikan konser lewat tren nostalgia** (meme "Yang beli tiketnya / Yang nonton konsernya", ajakan, pencarian teman nonton). Detail, definisi kerja, dan kelemahan ada di `ARAH_PENELITIAN.md`.
+Ravel dan MCR menjual nostalgia lewat promosi resmi. **Penonton ikut mempromosikan konser lewat tren nostalgia.** Detail, definisi kerja, dan kelemahan: `ARAH_PENELITIAN.md`.
+
+## Aturan sumber dan data (WAJIB, mengikuti aturan PROJECT-SCOPUS)
+
+1. **Setiap sumber yang disitir harus ada berkasnya di repo dan benar-benar terbaca oleh Claude.** Daftarnya `sumber/daftar_sumber.csv`. Hanya sumber berstatus `ADA_TERBACA` yang boleh disitir. Status `TIDAK_ADA` = jangan dipakai, jangan disitir dari ingatan.
+2. Setiap angka, kutipan, atau klaim empiris harus menyebut **berkas dan lokasinya** (nama berkas + halaman/baris/id unit).
+3. Butuh sumber atau data baru? **Minta ke istri dengan cara paling ringan** (lihat bagian bawah). Setelah berkas masuk, baca dulu, perbarui `daftar_sumber.csv`, baru dipakai.
+4. Berkas yang tidak terbaca (PDF hasil pindai, gambar buram, berkas rusak): katakan terus terang dan minta versi yang lebih jelas. Jangan menebak isinya.
+5. **Data mentah tidak diubah** (`arsip_CASE22/`, `inbox/`). Hasil olahan ditulis ke berkas baru di `data_bersih/`. Jangan memakai path absolut.
+6. Untuk data pengguna media sosial, pakai `data_bersih/korpus/` (sudah disamarkan). `arsip_CASE22/` memuat nama akun asli dan wajah: jangan dicetak ke layar atau dikutip.
+
+## Cara meminta data ke istri (ringan)
+
+- Minta **tangkapan layar atau foto dari HP**, bukan mengetik. Claude yang membaca teksnya dari gambar dan mengisi CSV.
+- Maksimal **5 gambar sekali**. Jelaskan persis: akun mana, unggahan yang mana, bagian layar mana (mis. "unggahan Ravel soal tiket, plus kolom komentar teratas").
+- Gambar diletakkan di folder `inbox/`. Setelah dibaca, Claude merangkum apa yang ditemukan, mengisi `templates/korpus_template.csv`, dan menyamarkan nama akun.
+- Jelaskan juga **kenapa** data itu dibutuhkan, dalam satu kalimat.
 
 ## Yang BOLEH dan TIDAK
 
-- BOLEH: membaca data di `private/korpus/`, mengodekan, memverifikasi, merangkum, mencari sumber, membimbing penulisan, mengisi template.
-- BOLEH: membimbing pengambilan data **manual**: tangkapan layar dari HP, lalu ditranskripsi ke `templates/korpus_template.csv`.
-- **TIDAK**: menyarankan atau menulis skrip scraping, otomasi browser, emulator, atau alat anti-deteksi bot. Laptop dan situasi ini tidak mendukungnya, dan platform melarangnya.
-- **TIDAK**: menyentuh isi `private/` untuk dikirim ke mana pun selain sesi ini. Jangan mengunggahnya ke layanan lain.
+- BOLEH: membaca data, mengodekan, memverifikasi, merangkum, mencari dan memverifikasi sumber, membimbing penulisan, mengisi template.
+- **TIDAK**: menyarankan atau menulis skrip scraping, otomasi browser, emulator, atau alat anti-deteksi bot.
+- **TIDAK**: mengirim isi repo ke layanan lain.
 - **TIDAK**: mengutip nama akun, nama asli, atau wajah penonton. Samarkan (U001, V001, dst.) dan buang `@mention`.
-- **TIDAK**: mengarang sumber, judul, angka, atau kutipan. Sumber yang tidak bisa diverifikasi ditandai "perlu verifikasi".
+- **TIDAK**: mengarang sumber, judul, angka, atau kutipan.
 
 ## Kejujuran ilmiah
 
 - Sebutkan kelemahan atau asumsi yang lemah **lebih dulu**, tanpa basa-basi pujian.
 - Untuk klaim penting beri label keyakinan: [High], [Medium], [Low] dan dasarnya.
-- Kode dari AI (kata kunci) hanyalah draf. Selalu minta pengguna memverifikasi.
-- Lingkup data: hanya konser **Jakarta**. Materi konser Filipina/Malaysia diberi `lingkup=LUAR`.
-- Penulisan: pemilik proyek mencabut larangan menulis untuk CASE22. Tetap **tanyakan di awal** apakah istrinya ingin Claude menulis draf atau hanya membimbing. Bila Claude menulis, sertakan catatan penggunaan AI dan sarankan pengecekan aturan kampus. Pakai skill `naskah-id` untuk teks akademik Indonesia dan `avoid-ai-writing` untuk audit gaya.
+- Kode dari AI (kata kunci) hanyalah draf. Minta pengguna memverifikasi sampel.
+- Lingkup data: hanya konser **Jakarta**. Filipina/Malaysia = `lingkup=LUAR`.
+- Penulisan: pemilik mencabut larangan menulis untuk CASE22. Tetap **tanyakan di awal** apakah istrinya ingin Claude menulis draf atau hanya membimbing. Bila Claude menulis, sertakan catatan penggunaan AI dan sarankan pengecekan aturan kampus. Pakai `naskah-id` untuk teks akademik Indonesia dan `avoid-ai-writing` untuk audit gaya.
 
 ## Git: WAJIB, tiap sesi dengan istri
 
-Tujuan: pemilik bisa melacak apa yang dikerjakan.
-
-1. Awal sesi: `git pull`, lalu buat cabang baru: `git switch -c istri/YYYY-MM-DD` (PowerShell: `git switch -c ("istri/" + (Get-Date -Format yyyy-MM-dd))`). Jika cabang hari itu sudah ada, pakai `git switch`.
-2. **Setiap perubahan**: `git add -A`, `git commit -m "<ringkas>"`, lalu `git push -u origin HEAD`. Jangan menumpuk perubahan.
-3. **Jangan** pernah push ke `main`. **Jangan** `--force`. **Jangan** commit isi `private/` (sudah di `.gitignore`; periksa `git status` sebelum commit).
-4. Jika push gagal (belum login GitHub, tidak ada internet): tetap commit lokal, catat di `PROGRESS.md`, dan beri tahu pengguna cara memperbaikinya. Jangan menyerah diam-diam.
-5. Repo ini bisa **publik**: jangan masukkan data penonton, isi naskah, atau nama orang ke berkas yang dilacak git, termasuk `PROGRESS.md`.
+1. Awal sesi: `git pull`, lalu `git switch -c istri/YYYY-MM-DD` (PowerShell: `git switch -c ("istri/" + (Get-Date -Format yyyy-MM-dd))`). Bila cabang hari itu sudah ada, pakai `git switch`.
+2. **Setiap perubahan**: `git add -A`, `git commit -m "<ringkas>"`, `git push -u origin HEAD`. Jangan menumpuk.
+3. **Jangan** push ke `main`. **Jangan** `--force`.
+4. Push gagal (belum login, tidak ada internet)? Tetap commit lokal, catat di `PROGRESS.md`, dan bantu pengguna memperbaikinya.
+5. **Peringatan visibilitas:** repo ini memuat video berwajah, nama akun, dan PDF jurnal. Seharusnya **privat**. Sebelum push pertama jalankan `gh repo view --json visibility` (bila `gh` ada). Jika `PUBLIC`, **beri tahu istrinya** dan minta dia mengabari suaminya. Jangan menambah data mentah baru sampai jelas.
 
 ## Log progress (singkat)
 
 Setelah tiap perubahan bermakna, tambah **satu baris** di `PROGRESS.md`:
 `YYYY-MM-DD | siapa | apa yang dikerjakan | langkah berikut`
-Maksimal dua kalimat. Tanpa data mentah.
+Maksimal dua kalimat.
 
 ## Peta repo
 
-- `ARAH_PENELITIAN.md`: arah, definisi kerja, kelemahan, prioritas
-- `PANDUAN_ISTRI.md`: panduan langkah demi langkah untuknya
-- `PROGRESS.md`: log singkat
+- `ARAH_PENELITIAN.md`, `PANDUAN_ISTRI.md`, `PROGRESS.md`
+- `sumber/daftar_sumber.csv`: registri sumber dan statusnya
+- `data_bersih/korpus/`: korpus tersamarkan (pakai ini); `data_bersih/naskah/`: proposal v3
+- `arsip_CASE22/`: arsip mentah CASE22 (video, JSON mentah, PDF jurnal, hasil konversi)
+- `inbox/`: tangkapan layar dari istri
 - `templates/`: `kodebook.md`, `korpus_template.csv`
-- `.claude/skills/`: `netnografi-mcr` (khusus proyek), `naskah-id`, `avoid-ai-writing`, `citation-management`, `academic-paper`, `academic-paper-reviewer`
-- `private/` (tidak ada di git): korpus bersih dan naskah. Diletakkan manual dari bundel yang dikirim suaminya.
+- `.claude/skills/`: `netnografi-mcr`, `sumber-wajib`, `naskah-id`, `avoid-ai-writing`, `citation-management`, `academic-paper`, `academic-paper-reviewer`

@@ -7,8 +7,9 @@ description: Panduan kerja proyek netnografi MCR Live in Jakarta 2026 (CASE22). 
 
 ## Langkah awal (selalu)
 1. Baca `ARAH_PENELITIAN.md` dan `PROGRESS.md`.
-2. Ingat batas lingkungan: pengguna biasanya istri pemilik proyek, laptop Windows 10 lama, **tanpa emulator**. Tidak ada otomasi atau scraping. Jalur data = tangkapan layar manual dari HP.
-3. Ikuti protokol Git dan log di `CLAUDE.md`.
+2. Aturan sumber: patuhi skill `sumber-wajib` dan `sumber/daftar_sumber.csv` (hanya `ADA_TERBACA` yang boleh disitir).
+3. Ingat batas lingkungan: pengguna biasanya istri pemilik proyek, laptop Windows 10 lama, **tanpa emulator**. Tidak ada otomasi atau scraping. Jalur data = tangkapan layar manual dari HP. Minta **maksimal 5 gambar sekali** ke folder `inbox/`; Claude yang membaca teks dari gambar dan mengisi CSV (jangan minta dia mengetik).
+4. Ikuti protokol Git dan log di `CLAUDE.md`.
 
 ## Pengumpulan manual (satu unit = satu unggahan atau satu komentar)
 - Hanya konten publik. Tanpa suka, ikuti, atau komentar.
@@ -22,7 +23,7 @@ description: Panduan kerja proyek netnografi MCR Live in Jakarta 2026 (CASE22). 
 - Jangan menyimpulkan dampak penjualan. Klaim dibatasi pada **bentuk dan fungsi** promosi.
 
 ## Sebelum menulis klaim
-1. Cek bahwa setiap angka berasal dari berkas di `private/korpus/`. Sebutkan berkasnya.
+1. Cek bahwa setiap angka berasal dari berkas di `data_bersih/korpus/`. Sebutkan berkasnya.
 2. Sebut kelemahan lebih dulu (cakupan komentar ±70%, satu reel dominan, satu templat meme dominan).
 3. Sitasi hanya dari sumber yang sudah diverifikasi. Konsep baru (eWOM, prosumer, meme) = **perlu verifikasi**, jangan dari ingatan.
 

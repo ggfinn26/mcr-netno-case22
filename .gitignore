@@ -1,10 +1,5 @@
-# Data dan naskah privat: jangan pernah masuk repo publik
-private/
+# Berkas sementara/rahasia
 *.zip
-*.mp4
-*.mov
-*.mkv
-*.webm
 ig_shots/
 .playwright-mcp/
 .env
