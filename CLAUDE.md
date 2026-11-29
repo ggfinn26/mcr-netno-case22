@@ -51,6 +51,7 @@ Ravel dan MCR menjual nostalgia lewat promosi resmi. **Penonton ikut mempromosik
 - Maksimal **5 gambar sekali**. Jelaskan persis: akun mana, unggahan yang mana, bagian layar mana (mis. "unggahan Ravel soal tiket, plus kolom komentar teratas").
 - Gambar diletakkan di folder `inbox/`. Setelah dibaca, Claude merangkum apa yang ditemukan, mengisi `templates/korpus_template.csv`, dan menyamarkan nama akun.
 - Jelaskan juga **kenapa** data itu dibutuhkan, dalam satu kalimat.
+- **TikTok tersimpan (50+ video):** minta **tautannya** (disalin satu-satu atau lewat ekspor "Unduh data Anda" format JSON). Setelah ada di `inbox/`, jalankan `python tools/tiktok_tautan_ke_csv.py inbox/<berkas> data_bersih/korpus/tiktok_tersimpan.csv` (atau `tools/tiktok_tautan_ke_csv.ps1` bila tidak ada Python). Satu permintaan biasa per tautan, jeda 2-5 detik, berhenti setelah 3 kegagalan berturut-turut (jangan dipaksa, jangan menghindari blokir; lapor ke Sabilla). Hasilnya CSV tanpa nama akun.
 
 ## Yang BOLEH dan TIDAK
 
