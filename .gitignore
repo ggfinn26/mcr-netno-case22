@@ -5,3 +5,10 @@ ig_shots/
 .env
 Thumbs.db
 .DS_Store
+
+# Mentah ber-handle: simpan lokal, jangan dilacak
+inbox/tiktok_tautan*.txt
+arsip_CASE22/data/corpus/tiktok_cari_tren_gabungan.json
+inbox/*.png
+inbox/*.jpg
+inbox/*.jpeg

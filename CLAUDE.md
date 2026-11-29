@@ -75,7 +75,7 @@ Ravel dan MCR menjual nostalgia lewat promosi resmi. **Penonton ikut mempromosik
 2. **Setiap perubahan**: `git add -A`, `git commit -m "<ringkas>"`, `git push -u origin HEAD`. Jangan menumpuk.
 3. **Jangan** push ke `main`. **Jangan** `--force`.
 4. Push gagal (belum login, tidak ada internet)? Tetap commit lokal, catat di `PROGRESS.md`, dan bantu pengguna memperbaikinya.
-5. **Peringatan visibilitas:** repo ini memuat video berwajah, nama akun, dan PDF jurnal. Seharusnya **privat**. Sebelum push pertama jalankan `gh repo view --json visibility` (bila `gh` ada). Jika `PUBLIC`, **beri tahu istrinya** dan minta dia mengabari suaminya. Jangan menambah data mentah baru sampai jelas.
+5. **Status visibilitas (2026-11-29): repo ini PUBLIK sementara**, keputusan pemilik karena tidak sempat mengatur akses. `arsip_CASE22/` (video berwajah, JSON ber-handle, PDF jurnal) sudah terlanjur terbit. **Jangan menambah data mentah baru**: tidak ada video, tangkapan layar berwajah, nama akun, atau PDF jurnal baru di berkas terlacak. Data baru hanya dalam bentuk tersamarkan di `data_bersih/`. Berkas mentah baru disimpan lokal dan diabaikan git. Ingatkan Sabilla dan Ahnaf agar repo dijadikan privat begitu ada sinyal (di aplikasi GitHub: Settings, Change visibility, Private).
 
 ## Log progress (singkat)
 

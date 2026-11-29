@@ -2,7 +2,7 @@
 
 Penelitian kualitatif: bagaimana penonton konser My Chemical Romance Live in Jakarta (22 November 2026) ikut mempromosikan acara lewat tren nostalgia, sementara promotor (Ravel Entertainment) dan band menjual nostalgia.
 
-**Repo ini harus PRIVAT.** Isinya mencakup video berwajah, nama akun penonton di arsip mentah, dan PDF jurnal.
+**Status 2026-11-29: repo ini PUBLIK sementara** (keputusan pemilik karena tidak sempat mengatur akses saat berlayar). Arsip mentah (video berwajah, JSON ber-handle, PDF jurnal) sudah terlanjur terbit. **Jadikan privat begitu ada sinyal.** Jangan menambah data mentah baru.
 
 - `ARAH_PENELITIAN.md`: arah, definisi kerja, kelemahan
 - `PANDUAN_ISTRI.md`: panduan kerja langkah demi langkah

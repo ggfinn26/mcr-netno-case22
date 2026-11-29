@@ -71,7 +71,7 @@ Kadang situs menolak unduhan otomatis (ada tulisan "verify you are human" atau c
 ## Aturan penting
 
 - Hanya unggahan **publik**. Jangan menekan suka, ikuti, atau komentar.
-- Jangan membagikan folder `arsip_CASE22/` (ada wajah dan nama akun asli). Repo ini harus **privat**.
+- Jangan membagikan folder `arsip_CASE22/` (ada wajah dan nama akun asli). Repo ini **sedang publik sementara**: jangan menaruh video, foto berwajah, atau nama akun baru di dalamnya.
 - Konser Filipina dan Malaysia tidak dipakai. Ragu? Tanya Claude.
 - Claude tidak boleh menyitir sumber yang berkasnya tidak ada. Itu aturan kualitas, bukan hambatan.
 
