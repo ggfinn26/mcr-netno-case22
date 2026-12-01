@@ -12,3 +12,6 @@ arsip_CASE22/data/corpus/tiktok_cari_tren_gabungan.json
 inbox/*.png
 inbox/*.jpg
 inbox/*.jpeg
+inbox/*.csv
+inbox/*.mp4
+*.mp4
